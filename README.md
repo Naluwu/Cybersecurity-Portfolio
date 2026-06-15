@@ -18,26 +18,16 @@ Current Learning Path
 
 Repository Contents
 
-SOC Investigations
-
-
-Real-world style security investigations and incident analysis exercises.
-
-TryHackMe Labs
-
-Summaries, notes, and lessons learned from completed TryHackMe rooms.
-
-Security Tools
-
-Projects and scripts created to automate or assist with security tasks.
-
-Network Security
-
-Notes and labs covering networking and security concepts.
-
-Security Notes
-
-Study notes covering cybersecurity concepts, tools, and best practices.
+* SOC Investigations
+* Real-world style security investigations and incident analysis exercises.
+* TryHackMe Labs
+* Summaries, notes, and lessons learned from completed TryHackMe rooms.
+* Security Tools
+* Projects and scripts created to automate or assist with security tasks.
+* Network Security
+* Notes and labs covering networking and security concepts.
+* Security Notes
+* Study notes covering cybersecurity concepts, tools, and best practices.
 
 Skills
 
