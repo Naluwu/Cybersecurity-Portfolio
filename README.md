@@ -1,5 +1,5 @@
 
-I am an aspiring Cybersecurity Analyst with a strong interest in Security Operations Center (SOC) operations, Network Security, and Cloud Security.
+I am a Cybersecurity Analyst focused on Security Operations Center (SOC) operations, Network Security, and Cloud Security.
 
 I hold the CompTIA Security+ certification and am actively developing hands-on cybersecurity skills through practical labs, investigations, and security projects.
 
